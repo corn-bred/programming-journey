@@ -625,3 +625,12 @@ I learned a bit more about the `FetchContent` tool for CMake and added ImGUI to 
 
 #### August 28
 I learned the basics of ImGui, like sliders, checkboxes, dropdowns, and buttons. I'll probably add some of this to my path tracer later.
+
+#### November
+
+I think I finished my pathtracer. I made the SVGF denoisers, and on the way, learned more math and the ability to read research papers. 
+I don't really know what to do next, though. I have some choices which I find interesting:
+- Go deeper into path tracing
+- Learn another graphics API (eg. DirectX & Vulkan)
+- Create a rasterizer from scratch
+- Make an engine? (Might be too complex)
