@@ -634,3 +634,6 @@ I don't really know what to do next, though. I have some choices which I find in
 - Learn another graphics API (eg. DirectX & Vulkan)
 - Create a rasterizer from scratch
 - Make an engine? (Might be too complex)
+
+#### December 4
+I'm going to clean up my code in raytracer after making a better custom object loader.
