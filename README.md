@@ -634,3 +634,7 @@ I don't really know what to do next, though. I have some choices which I find in
 - Learn another graphics API (eg. DirectX & Vulkan)
 - Create a rasterizer from scratch
 - Make an engine? (Might be too complex)
+
+#### December 23
+
+I need to learn shadow mapping, so I'll spend a couple of days figuring that out here.
