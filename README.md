@@ -642,3 +642,7 @@ I'm going to clean up my code in raytracer after making a better custom object l
 #### December 23
 
 I need to learn shadow mapping, so I'll spend a couple of days figuring that out here.
+
+#### December 24
+
+I have made the most confusing piece of code, looking back. I'm sure my current code is still really bad, but I can't read this. I'm currently figuring out how to reload textures.

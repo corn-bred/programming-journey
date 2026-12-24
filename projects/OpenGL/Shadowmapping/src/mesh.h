@@ -68,6 +68,8 @@ class Mesh {
             else if(name == "texture_specular")
                 number = std::to_string(specularNum++);
 
+            //std::cout << "texture " << number << ": " << name;
+
             shader.setint(("material." + name + number).c_str(), i);
             glBindTexture(GL_TEXTURE_2D, textures[i].ID);
         }
